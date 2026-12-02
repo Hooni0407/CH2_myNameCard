@@ -1,0 +1,98 @@
+/* ====================================================== */
+/* grid 생성 */
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+main > section {
+  background-color: #fff;
+  border: 1px solid #1d64b0;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+#Profile,
+#About,
+#hanmadi {
+  grid-column: 1 / -1;
+}
+
+main > hr {
+  display: none;
+}
+/* ====================================================== */
+/* 원형 */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* 찌그러지지 않게 */
+  object-position: top; /* 얼굴이 잘리지 않게 */
+  border: 3px solid #167d8d;
+  border-radius: 50%;
+  padding: 5px; /* 사진과 테두리 사이 간격 */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* 그림자 */
+}
+
+/* 기본정보 */
+.section-title {
+  display: inline-block;
+  background-color: #60c1e5;
+  color: #e3f2fd;
+  padding: 0.3rem 1rem;
+  border-radius: 10px;
+}
+
+/* nav 정렬 */
+nav {
+  text-align: center;
+}
+
+/* 배경 색상 지정 */
+body {
+  background-color: #e3f2fd;
+}
+
+/* 프로필 사진 정렬 */
+.info-box {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* 프로필 박스  */
+.profile-body {
+  width: min(100%, 900px);
+  margin: 10px auto; /* auto: 가운데로 자동정렬 */
+  border: 1px solid #1d64b0;
+  border-radius: 10px; /* 모따기 */
+  box-shadow: 0px 6px 20px #b9e4e8;
+  text-align: center; /* 박스 내 글자 정렬 */
+  background-color: #90caf9;
+  color: #005a9c;
+}
+
+/* 제목 폰트 */
+@font-face {
+  font-family: "BusanDandiMyeongjo";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l-2/l/부산단디명조M.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+/* 제목 폰트 */
+@font-face {
+  font-family: "BusanDandiMyeongjo";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l-2/l/부산단디명조B.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+/* 제목 폰트 */
+.title-font {
+  font-family: "BusanDandiMyeongjo", serif;
+}
